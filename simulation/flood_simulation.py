@@ -6,6 +6,8 @@ def simulate_flood(dem, rainfall, steps=20, flow_rate=0.2):
     dem: elevation grid
     rainfall: rainfall intensity (scalar)
     steps: number of simulation steps
+    C:\Users\Admin\Desktop\projects\flood_digital_twin\simulation\flood_simulation.py
+    python run_pipeline.py
     """
 
     water = np.zeros_like(dem)

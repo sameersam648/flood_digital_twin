@@ -37,6 +37,8 @@ Thumbs.db
 # Project specific
 data/raw/*
 !data/raw/.gitkeep
+data/raw/dem/city_dem.tif
+data/processed/features/flood_features.csv
 logs/
 *.log
 .env
